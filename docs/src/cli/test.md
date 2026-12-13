@@ -22,9 +22,10 @@ Only run tests from the given filename in the corpus.
 
 ### `-p/--grammar-path <PATH>`
 
-The path to the directory containing the grammar.
+The path to the directory containing the grammar. This implies `--rebuild`.
+Supply `--grammar-path` on its own when building a parser from another directory.
 
-### `--lib-path`
+### `-l/--lib-path <PATH>`
 
 The path to the parser's dynamic library. This is used instead of the cached or automatically generated dynamic library.
 
@@ -85,7 +86,7 @@ Show parsing statistics when tests are being run. One of `all`, `outliers-and-to
 
 ### `-r/--rebuild`
 
-Force a rebuild of the parser before running tests.
+Force a rebuild of the parser before running tests. `--grammar-path` already rebuilds the parser.
 
 ### `--overview-only`
 
